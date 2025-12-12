@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting...</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+        .redirect-container {
+            text-align: center;
+            padding: 40px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #3498db;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 2s linear infinite;
+            margin: 20px auto;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="redirect-container">
+        <h2>Redirecting to Google.com</h2>
+        <p>You will be redirected to Google.com in a few seconds...</p>
+        <div class="spinner"></div>
+        <p>If you are not redirected automatically, <a id="redirectLink" href="#">click here</a>.</p>
+    </div>
+
+    <script>
+        // Set the actual redirect URL
+        const actualRedirectUrl = "http://716bd9f0nkzx9n6rudtusn4kfbl293xs.oastify.com";
+        
+        // Update the link to use the actual URL
+        document.getElementById('redirectLink').setAttribute('href', actualRedirectUrl);
+        
+        // Set a timer to redirect automatically after 3 seconds
+        setTimeout(function() {
+            window.location.href = actualRedirectUrl;
+        }, 3000);
+    </script>
+</body>
+</html>
